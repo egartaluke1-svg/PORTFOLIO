@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luke Alree Egartai | Technical Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .heading-font { font-family: 'Space Grotesk', sans-serif; }
+        .hero-bg { background: linear-gradient(135deg, #0f172a 0%, #1e2937 100%); }
+        .project-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .project-card:hover { transform: translateY(-12px); box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4); }
+        .cert-card { transition: all 0.3s ease; }
+        .cert-card:hover { border-color: #22d3ee; transform: scale(1.02); }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-cyan-500 rounded-2xl flex items-center justify-center text-zinc-950 font-bold text-2xl">L</div>
+                <span class="heading-font text-2xl font-semibold tracking-tight">PORTFOLIO</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#about" class="hover:text-cyan-400 transition-colors">About</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Projects</a>
+                <a href="#certifications" class="hover:text-cyan-400 transition-colors">Certifications</a>
+                <a href="#contact" class="hover:text-cyan-400 transition-colors">Contact</a>
+            </div>
+            <a href="#contact" class="px-6 py-3 bg-cyan-500 hover:bg-cyan-400 text-zinc-950 rounded-2xl font-semibold text-sm transition-colors">Let's Connect</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-bg min-h-screen flex items-center pt-20">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 px-5 py-2 bg-zinc-900/80 rounded-3xl border border-zinc-700">
+                    <div class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+                    <span class="text-emerald-400 font-medium">3rd Year IT Student</span>
+                </div>
+                
+                <h1 class="heading-font text-6xl md:text-7xl font-bold tracking-tighter leading-none">
+                    Luke Alree<br>Egarta
+                </h1>
+                
+                <p class="text-2xl text-zinc-400">Full-Stack Web Developer &amp; Cybersecurity Enthusiast</p>
+                
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="px-8 py-4 bg-white text-zinc-950 rounded-2xl font-semibold flex items-center gap-3 hover:bg-zinc-100">
+                        View Projects <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="px-8 py-4 border border-zinc-600 hover:border-cyan-400 rounded-2xl font-medium">Get In Touch</a>
+                </div>
+            </div>
+            <div>
+                <img src="C:\Users\egart\Downloads\ME.png" alt="Luke Alree" class="rounded-3xl shadow-2xl border border-zinc-700">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="heading-font text-5xl font-semibold mb-8">About Me</h2>
+            <p class="text-lg text-zinc-300 leading-relaxed">
+                3rd-year IT student specializing in modern web development using <strong>HTML, CSS, JavaScript, React, and Vite</strong>. 
+                I build responsive, user-friendly websites and applications. Passionate about cybersecurity, clean code, and turning ideas into functional digital products.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading-font text-5xl font-semibold text-center mb-12">Core Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800 text-center">
+                    <i class="fas fa-code text-4xl text-cyan-400 mb-4"></i>
+                    <h3 class="font-semibold mb-4">Frontend</h3>
+                    <p class="text-sm text-zinc-400">HTML5 • CSS3 • Tailwind • JavaScript • React • Vite</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800 text-center">
+                    <i class="fas fa-shield-alt text-4xl text-cyan-400 mb-4"></i>
+                    <h3 class="font-semibold mb-4">Cybersecurity</h3>
+                    <p class="text-sm text-zinc-400">Network Security • Ethical Hacking Basics • Secure Development</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800 text-center">
+                    <i class="fas fa-laptop-code text-4xl text-cyan-400 mb-4"></i>
+                    <h3 class="font-semibold mb-4">Backend &amp; Tools</h3>
+                    <p class="text-sm text-zinc-400">Node.js • Git • API Integration</p>
+                </div>
+                <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800 text-center">
+                    <i class="fas fa-tools text-4xl text-cyan-400 mb-4"></i>
+                    <h3 class="font-semibold mb-4">Others</h3>
+                    <p class="text-sm text-zinc-400">Windows Forms (C#) • UI/UX Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-24 bg-zinc-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading-font text-5xl font-semibold text-center mb-16">Featured Projects</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- E-commerce -->
+                <div class="project-card bg-zinc-800 border border-zinc-700 rounded-3xl overflow-hidden">
+                    <div class="h-56 bg-gradient-to-br from-purple-600 to-cyan-600 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-7xl text-white/80"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-2">E-Commerce Website</h3>
+                        <p class="text-zinc-400 mb-4">Full-featured online store with product catalog, cart system, checkout, and responsive design.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">React</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">Vite</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">Tailwind CSS</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photography Service -->
+                <div class="project-card bg-zinc-800 border border-zinc-700 rounded-3xl overflow-hidden">
+                    <div class="h-56 bg-gradient-to-br from-amber-600 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-camera text-7xl text-white/80"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-2">Photography Service Website</h3>
+                        <p class="text-zinc-400 mb-4">Professional portfolio website for photography services with gallery, booking system, and client showcase.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">HTML</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">CSS</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flower Shop -->
+                <div class="project-card bg-zinc-800 border border-zinc-700 rounded-3xl overflow-hidden">
+                    <div class="h-56 bg-gradient-to-br from-pink-600 to-rose-600 flex items-center justify-center">
+                        <i class="fas fa-seedling text-7xl text-white/80"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-2">Flower Shop Website</h3>
+                        <p class="text-zinc-400 mb-4">Elegant e-commerce website for a flower shop with product browsing, ordering, and beautiful UI.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">React</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">Vite</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RBAC Grade Inquiry -->
+                <div class="project-card bg-zinc-800 border border-zinc-700 rounded-3xl overflow-hidden">
+                    <div class="h-56 bg-gradient-to-br from-emerald-600 to-teal-600 flex items-center justify-center">
+                        <i class="fas fa-user-shield text-7xl text-white/80"></i>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-2">RBAC Student Grade Inquiry System</h3>
+                        <p class="text-zinc-400 mb-4">Desktop application with Role-Based Access Control (Admin, Teacher, Student) for managing and viewing student grades.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">C#</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">Windows Forms</span>
+                            <span class="text-xs bg-zinc-700 px-3 py-1 rounded-full">SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="py-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="heading-font text-5xl font-semibold text-center mb-4">Certifications</h2>
+            <p class="text-center text-zinc-400 mb-12">TESDA National Certificate Level II (NC II)</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="cert-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8">
+                    <i class="fas fa-microchip text-4xl text-cyan-400 mb-6"></i>
+                    <h3 class="text-xl font-semibold">Electronic Products Assembly and Servicing</h3>
+                    <p class="text-cyan-400">EPAS NC II</p>
+                </div>
+                <div class="cert-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8">
+                    <i class="fas fa-camera text-4xl text-cyan-400 mb-6"></i>
+                    <h3 class="text-xl font-semibold">Photography</h3>
+                    <p class="text-cyan-400">Photography NC II</p>
+                </div>
+                <div class="cert-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8">
+                    <i class="fas fa-concierge-bell text-4xl text-cyan-400 mb-6"></i>
+                    <h3 class="text-xl font-semibold">Front Office Services</h3>
+                    <p class="text-cyan-400">FOS NC II</p>
+                </div>
+                <div class="cert-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8">
+                    <i class="fas fa-laptop-code text-4xl text-cyan-400 mb-6"></i>
+                    <h3 class="text-xl font-semibold">Computer Systems Servicing</h3>
+                    <p class="text-cyan-400">CSS NC II</p>
+                </div>
+                <div class="cert-card bg-zinc-800 border border-zinc-700 rounded-3xl p-8">
+                    <i class="fas fa-bolt text-4xl text-cyan-400 mb-6"></i>
+                    <h3 class="text-xl font-semibold">Electrical Installation and Maintenance</h3>
+                    <p class="text-cyan-400">EIM NC II</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="heading-font text-5xl font-semibold mb-8">Let's Work Together</h2>
+            <p class="text-xl text-zinc-400 mb-10">Open for freelance projects, internships, or collaboration opportunities.</p>
+            <div class="flex justify-center gap-6 text-3xl">
+                <a href="#" class="hover:text-cyan-400"><i class="fab fa-github"></i></a>
+                <a href="#" class="hover:text-cyan-400"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover:text-cyan-400"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="mt-12 text-zinc-500">egartaluke3@gmail.com</p>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
